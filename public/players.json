@@ -1,0 +1,122 @@
+[
+  {
+    "player_image": "https://i.ibb.co.com/d0qBGtLD/8mvq5v38-rashid-khan-625x300-26-June-24.webp",
+    "player_name": "Shakib Al Hasan",
+    "player_country": "Bangladesh",
+    "playing_role": "All-rounder",
+    "rating": 9.5,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Slow left-arm orthodox",
+    "price": "120,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/d0qBGtLD/8mvq5v38-rashid-khan-625x300-26-June-24.webp",
+    "player_name": "Tamim Iqbal",
+    "player_country": "Bangladesh",
+    "playing_role": "Batsman",
+    "rating": 8.8,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "price": "100,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/d0qBGtLD/8mvq5v38-rashid-khan-625x300-26-June-24.webp",
+    "player_name": "Mushfiqur Rahim",
+    "player_country": "Bangladesh",
+    "playing_role": "Wicketkeeper-Batsman",
+    "rating": 9.0,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "—",
+    "price": "110,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/d0qBGtLD/8mvq5v38-rashid-khan-625x300-26-June-24.webp",
+    "player_name": "Mustafizur Rahman",
+    "player_country": "Bangladesh",
+    "playing_role": "Bowler",
+    "rating": 8.9,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Left-arm fast-medium",
+    "price": "95,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/d0qBGtLD/8mvq5v38-rashid-khan-625x300-26-June-24.webp",
+    "player_name": "Mahmudullah Riyad",
+    "player_country": "Bangladesh",
+    "playing_role": "All-rounder",
+    "rating": 8.7,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "price": "90,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/d0qBGtLD/8mvq5v38-rashid-khan-625x300-26-June-24.webp",
+    "player_name": "Liton Das",
+    "player_country": "Bangladesh",
+    "playing_role": "Wicketkeeper-Batsman",
+    "rating": 8.6,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "—",
+    "price": "85,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/d0qBGtLD/8mvq5v38-rashid-khan-625x300-26-June-24.webp",
+    "player_name": "Andre Russell",
+    "player_country": "West Indies",
+    "playing_role": "All-rounder",
+    "rating": 9.4,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm fast",
+    "price": "140,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/d0qBGtLD/8mvq5v38-rashid-khan-625x300-26-June-24.webp",
+    "player_name": "Chris Gayle",
+    "player_country": "West Indies",
+    "playing_role": "Batsman",
+    "rating": 9.2,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "price": "130,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/d0qBGtLD/8mvq5v38-rashid-khan-625x300-26-June-24.webp",
+    "player_name": "David Miller",
+    "player_country": "South Africa",
+    "playing_role": "Batsman",
+    "rating": 8.9,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "price": "125,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/d0qBGtLD/8mvq5v38-rashid-khan-625x300-26-June-24.webp",
+    "player_name": "Rashid Khan",
+    "player_country": "Afghanistan",
+    "playing_role": "Bowler",
+    "rating": 9.3,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Legbreak googly",
+    "price": "135,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/d0qBGtLD/8mvq5v38-rashid-khan-625x300-26-June-24.webp",
+    "player_name": "AB de Villiers",
+    "player_country": "South Africa",
+    "playing_role": "Batsman",
+    "rating": 9.6,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm medium",
+    "price": "150,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/d0qBGtLD/8mvq5v38-rashid-khan-625x300-26-June-24.webp",
+    "player_name": "Lasith Malinga",
+    "player_country": "Sri Lanka",
+    "playing_role": "Bowler",
+    "rating": 8.5,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm fast",
+    "price": "100,000"
+  }
+]
